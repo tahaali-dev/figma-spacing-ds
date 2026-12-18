@@ -17,7 +17,7 @@ A mobile card with a different gap gets a separate proposal if the design suppor
 You need [Claude Code](https://code.claude.com/docs/en/skills) and a connected [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/). Inspection requires file access. Creating aliases and applying bindings requires edit permission and MCP tools that support those operations.
 
 ```sh
-git clone https://github.com/tech-hexcode/figma-spacing-ds.git
+git clone https://github.com/tahaali-dev/figma-spacing-ds.git
 cd figma-spacing-ds
 claude
 ```
